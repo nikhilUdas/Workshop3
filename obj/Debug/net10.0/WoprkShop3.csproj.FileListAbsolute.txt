@@ -1,0 +1,14 @@
+C:\Users\LOQ\Desktop\Projects\DOT NET\WoprkShop3\bin\Debug\net10.0\WoprkShop3.exe
+C:\Users\LOQ\Desktop\Projects\DOT NET\WoprkShop3\bin\Debug\net10.0\WoprkShop3.deps.json
+C:\Users\LOQ\Desktop\Projects\DOT NET\WoprkShop3\bin\Debug\net10.0\WoprkShop3.runtimeconfig.json
+C:\Users\LOQ\Desktop\Projects\DOT NET\WoprkShop3\bin\Debug\net10.0\WoprkShop3.dll
+C:\Users\LOQ\Desktop\Projects\DOT NET\WoprkShop3\bin\Debug\net10.0\WoprkShop3.pdb
+C:\Users\LOQ\Desktop\Projects\DOT NET\WoprkShop3\obj\Debug\net10.0\WoprkShop3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOQ\Desktop\Projects\DOT NET\WoprkShop3\obj\Debug\net10.0\WoprkShop3.AssemblyInfoInputs.cache
+C:\Users\LOQ\Desktop\Projects\DOT NET\WoprkShop3\obj\Debug\net10.0\WoprkShop3.AssemblyInfo.cs
+C:\Users\LOQ\Desktop\Projects\DOT NET\WoprkShop3\obj\Debug\net10.0\WoprkShop3.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\Desktop\Projects\DOT NET\WoprkShop3\obj\Debug\net10.0\WoprkShop3.dll
+C:\Users\LOQ\Desktop\Projects\DOT NET\WoprkShop3\obj\Debug\net10.0\refint\WoprkShop3.dll
+C:\Users\LOQ\Desktop\Projects\DOT NET\WoprkShop3\obj\Debug\net10.0\WoprkShop3.pdb
+C:\Users\LOQ\Desktop\Projects\DOT NET\WoprkShop3\obj\Debug\net10.0\WoprkShop3.genruntimeconfig.cache
+C:\Users\LOQ\Desktop\Projects\DOT NET\WoprkShop3\obj\Debug\net10.0\ref\WoprkShop3.dll
